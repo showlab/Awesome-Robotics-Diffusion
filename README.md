@@ -111,6 +111,10 @@ If our work helps you in your research, please kindly cite our paper 😀.
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2306.03310)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://libero-project.github.io/intro.html)
 
++ [Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics](https://github.com/CLICKPCLICK/modo-sim) (GitHub 2026)
+  [![Star](https://img.shields.io/github/stars/CLICKPCLICK/modo-sim.svg?style=social&label=Star)](https://github.com/CLICKPCLICK/modo-sim)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://huggingface.co/spaces/clickpclick/modo-pusht-env)
+
 
 
 <!-- Dexdeform: Dexterous deformable object manipulation with human demonstrations and differentiable physics (To be checked) -->
