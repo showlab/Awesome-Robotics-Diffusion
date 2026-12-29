@@ -168,6 +168,11 @@ If our work helps you in your research, please kindly cite our paper 😀.
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2504.08661)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://safeflowmatching.github.io/SafeFM/)
 
++ [Improving Generalist Policies via Contrastive Flow at Test-Time](https://arxiv.org/abs/2612.27445) (Dec 2026)
+  [![Star](https://img.shields.io/github/stars/dwipddalal/ContrastFlow.svg?style=social&label=Star)](https://github.com/dwipddalal/ContrastFlow)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.27445)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://contrastflow.github.io/)
+
 
 #### Architecture Level
 
